@@ -1,10 +1,4 @@
-# olist-ecommerce-analysis
-Python + MySQL + Power BI analysis of the Olist Brazilian e-commerce dataset
-
-
 # Olist E-Commerce Analysis
-
-Python + MySQL + Power BI analysis of the Olist Brazilian e-commerce dataset.
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
