@@ -22,6 +22,24 @@ Download the CSV files and place them in a `data/` folder next to `load_data.py`
 ## Tools
 Python, pandas, SQLAlchemy, MySQL, Power BI
 
+## Key Insights
+
+- **Total sales:** 13.59M across about 99K orders.
+- **Delivery performance:** average delivery time is 12 days, and about 8K orders (roughly 8%) were delivered late.
+- **Late deliveries by region:** São Paulo (SP) and Rio de Janeiro (RJ) have the most delayed orders, well ahead of every other state.
+- **Top categories:** health_beauty and watches_gifts lead in sales, followed by bed_bath_table, sports_leisure and computers_accessories.
+- **Monthly trend:** sales rise from January and peak around May.
+
+## Dashboard
+
+### Product & Customer Analysis
+
+![Product and Customer Analysis](Product%20and%20Customer%20Analysis.png)
+
+### Delivery Analysis
+
+![Delivery Analysis](Delivery%20Analysis.png)
+
 ## How to Run
 1. `pip install pandas sqlalchemy mysql-connector-python`
 2. Create the database: `CREATE DATABASE olist_db;`
