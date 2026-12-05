@@ -2,6 +2,7 @@
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
 Download the CSV files and place them in a `data/` folder next to `load_data.py`.
 
 ## Project Files
